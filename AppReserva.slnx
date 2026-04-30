@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../LogicaDeNegocio/LogicaDeNegocio.csproj" />
+  <Project Path="AppReserva.csproj" />
+</Solution>
